@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>Temperature Check</title>
+    </head>
+    <body>
+        
+        <script>
+
+            //Temperature Check Program
+
+            //Ask the user to enter a teperature
+            let inputTemp = prompt("Enter the temperature in Celsius:");
+
+            //Convert the input (string) to a number
+            let temperature = Number(inputTemp);
+
+            console.log("Temperature entered: " + temperature + "°C");
+
+            //Check if input is valid
+            if (isNaN(temperature)) {
+                console.log("Invalid input. Please enter a numeric value.");
+            } else {
+                //Determine the state of water at the given temperature
+                if (temperature <= 0) {
+                    console.log("At " + temperature + "°C, water is in solid state (ice).");
+                } else if (temperature >= 100) {
+                    console.log("At " + temperature + "°C, water is in gaseous state (steam).");
+                } else {
+                    console.log("At " + temperature + "°C, water is in liquid state.");
+                }
+            }
+        </script>
+    </body>
+</html>
